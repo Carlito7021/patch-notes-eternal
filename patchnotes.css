@@ -37,7 +37,8 @@ html {
 }
 
 .patchnotes-page .logo { text-decoration: none; }
-.patchnotes-page .logo img { object-fit: contain; }
+.patchnotes-page .logo img { object-fit: contain; 
+height: 30px;}
 .patchnotes-page .nav-links a { transition: color .25s ease; }
 .patchnotes-page .nav-links a.current { color: #fff; }
 
