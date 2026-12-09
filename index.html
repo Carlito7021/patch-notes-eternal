@@ -1,238 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Official ETERNAL Launcher Update 1.0.0 patch notes.">
-  <title>ETERNAL - Patch Notes</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171717">
+    <meta name="description" content="Eternal - a classic Fortnite experience.">
+    <meta name="keywords" content="Eternal, Fortnite OG, classic Fortnite, launcher">
 
-  <!-- Keep your original site stylesheet if you want to preserve shared styling. -->
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="patchnotes.css">
-  <link rel="icon" type="image/png" href="favicon.png">
+    <title>Eternal — Fortnite OG Experience</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
-<body class="patchnotes-page">
+<body>
+    <header class="navbar">
+        <a href="#" class="logo" aria-label="Eternal home">
+            <img src="logo.png" alt="Eternal logo">
+            <span>ETERNAL</span>
+        </a>
 
-  <main id="top">
-    <section class="pn-hero">
-      <div class="pn-hero-glow"></div>
-      <div class="pn-hero-content">
-        <span class="pn-eyebrow">ETERNAL LAUNCHER · OFFICIAL UPDATE</span>
-        <span class="pn-version"><i></i> UPDATE 1.0.0</span>
-        <h1>A NEW ERA<br><span>BEGINS.</span></h1>
-        <p class="pn-hero-lead">Welcome to ETERNAL.</p>
-        <p class="pn-hero-description">
-          A new experience is taking shape. Discover the latest changes,
-          improvements, and what comes next for the ETERNAL Launcher.
-        </p>
-        <a class="pn-button" href="#introduction">EXPLORE THE UPDATE <span>↓</span></a>
-      </div>
-      <div class="pn-hero-watermark" aria-hidden="true">ETERNAL</div>
-      <div class="pn-hero-bottom">
-        <span>THE CLASSIC NEVER FADES.</span>
-        <span>CHANGELOG / 001</span>
-      </div>
-    </section>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="https://discord.gg/pfVHV79qBG" target="_blank" rel="noopener noreferrer">DISCORD</a>
+            <a href="https://fortforge.co.uk/builds" target="_blank" rel="noopener noreferrer">FORTNITE VERSIONS</a>
+            <a href="patch notes.txt" target="_blank">PATCH NOTES</a>
+        </nav>
 
-    <section class="pn-intro pn-container" id="introduction">
-      <div class="pn-kicker"><span></span> A NEW CHAPTER</div>
-      <h2>WELCOME TO <span>ETERNAL.</span></h2>
-      <div class="pn-intro-copy">
-        <p>
-          A new experience is taking shape. ETERNAL Launcher is a
-          community-driven Fortnite experience launcher, built around
-          customization, nostalgia, and bringing different eras of Fortnite
-          together in one place.
-        </p>
-        <p>
-          This update marks the beginning of a new chapter for the project.
-          We've been working behind the scenes to improve the launcher,
-          refresh its identity, modernize its interface, and make the overall
-          experience better.
-        </p>
-        <p class="pn-intro-emphasis">Here's what's been worked on!</p>
-      </div>
-    </section>
-
-    <section class="pn-toc pn-container" aria-label="Update contents">
-      <div class="pn-toc-heading">
-        <span>UPDATE CONTENTS</span>
-        <span>JUMP TO A SECTION</span>
-      </div>
-      <div class="pn-toc-grid">
-        <a href="#whats-new"><b>01</b> What's New <span>↗</span></a>
-        <a href="#under-the-hood"><b>02</b> Under The Hood <span>↗</span></a>
-        <a href="#known-issues"><b>03</b> Known Issues <span>↗</span></a>
-        <a href="#whats-next"><b>04</b> What's Next? <span>↗</span></a>
-      </div>
-    </section>
-
-    <section class="pn-section pn-container" id="whats-new">
-      <div class="pn-section-heading">
-        <span class="pn-section-number">01</span>
-        <div><small>THE LATEST CHANGES</small><h2>WHAT'S <em>NEW?</em></h2></div>
-      </div>
-
-      <div class="pn-feature-grid">
-        <article class="pn-feature-card">
-          <div class="pn-card-meta"><span class="pn-symbol purple">✦</span><small>01 / BRANDING</small></div>
-          <h3>THE ETERNAL IDENTITY</h3>
-          <p class="pn-card-description">A refreshed identity and a new visual direction for the project.</p>
-          <ul>
-            <li>Introducing the ETERNAL Launcher branding.</li>
-            <li>New launcher identity and visual direction.</li>
-            <li>Updated community and support invitations.</li>
-            <li>Removed the old Donate section and its navigation entry.</li>
-            <li>Started transitioning away from the previous Syndicate branding.</li>
-          </ul>
-        </article>
-
-        <article class="pn-feature-card">
-          <div class="pn-card-meta"><span class="pn-symbol blue">◈</span><small>02 / INTEGRATION</small></div>
-          <h3>DISCORD INTEGRATION</h3>
-          <p class="pn-card-description">Improved connection handling and activity synchronization.</p>
-          <ul>
-            <li>Improved Discord Rich Presence integration.</li>
-            <li>Added connection-state handling.</li>
-            <li>Added feedback for connecting, connected, reconnecting, disconnected, and error states.</li>
-            <li>Improved activity synchronization.</li>
-            <li>Added presence cleanup when the launcher closes.</li>
-            <li>Tested Discord IPC communication and activity updates.</li>
-          </ul>
-        </article>
-
-        <article class="pn-feature-card">
-          <div class="pn-card-meta"><span class="pn-symbol gold">⚙</span><small>03 / PERSONALIZATION</small></div>
-          <h3>CUSTOMIZATION &amp; SETTINGS</h3>
-          <p class="pn-card-description">More control over the look, language, and behavior of the launcher.</p>
-          <ul>
-            <li>Multiple interface modes: Classic, Modern, Compact, Gaming, and Custom.</li>
-            <li>Language selection, including Portuguese (Brazil) and English.</li>
-            <li>Interface transparency controls.</li>
-            <li>Preference persistence.</li>
-            <li>Improved settings organization.</li>
-          </ul>
-        </article>
-
-        <article class="pn-feature-card">
-          <div class="pn-card-meta"><span class="pn-symbol green">↗</span><small>04 / EXPERIENCE</small></div>
-          <h3>LAUNCHER EXPERIENCE</h3>
-          <p class="pn-card-description">Refinements to navigation, access, and the overall interface.</p>
-          <ul>
-            <li>Improvements to navigation and launcher structure.</li>
-            <li>Updated community links throughout relevant launcher content.</li>
-            <li>Improved support and Discord access.</li>
-            <li>Additional localization work.</li>
-            <li>Initial visual refresh across launcher components.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="pn-section pn-container" id="under-the-hood">
-      <div class="pn-section-heading">
-        <span class="pn-section-number">02</span>
-        <div><small>TECHNICAL IMPROVEMENTS</small><h2>UNDER THE <em>HOOD.</em></h2></div>
-      </div>
-      <p class="pn-section-lead">We've also made improvements behind the scenes:</p>
-
-      <div class="pn-technical-panel">
-        <div class="pn-panel-heading">
-          <span class="pn-panel-icon">⌘</span>
-          <div><h3>DEVELOPMENT &amp; VALIDATION</h3><p>Behind-the-scenes work included in this update.</p></div>
+        <div class="nav-right">
+            <span class="username">PLAYER 1</span>
+            <a href="https://download1338.mediafire.com/8ra57fy8c2mgE9dxU6EQMufnf2CIk2UpDAvrDmZnJxYiEedq3VBKAatPj5-NwRaSRW3OsbVqEjC1H3Qwev22PLmVFwPO318g5FbGgxpwWFqDiB5JKBxqla4u4HtWQnp8QWmOeqK4uOVFFGElmU8KtdhPgp2p20VfxuQyHqFJrwkREKQ/v6fowv2etz3jiaw/eternalteste.rar"
+               class="nav-download" target="_self">DOWNLOAD</a>
         </div>
-        <ul class="pn-check-list">
-          <li>Updated community invitation references in relevant distributed content.</li>
-          <li>Updated the backend unban message.</li>
-          <li>Improved Discord connection handling.</li>
-          <li>Reviewed localization resources.</li>
-          <li>Preserved existing integrity checks and file hashes.</li>
-          <li>Performed clean build and publish validation.</li>
-          <li>Ran 53 launcher verification checks.</li>
-          <li>Captured 20 screenshots for visual validation.</li>
-          <li>Successfully tested Discord IPC handshake, activity sending, and presence clearing.</li>
-        </ul>
-      </div>
+    </header>
 
-      <div class="pn-stats">
-        <div><strong>53</strong><span>LAUNCHER VERIFICATION CHECKS</span></div>
-        <div><strong>20</strong><span>VISUAL VALIDATION SCREENSHOTS</span></div>
-        <div><strong>5</strong><span>INTERFACE MODES</span></div>
-      </div>
-    </section>
+    <main class="hero">
+        <div class="hero-shade" aria-hidden="true"></div>
 
-    <section class="pn-section pn-container" id="known-issues">
-      <div class="pn-section-heading">
-        <span class="pn-section-number">03</span>
-        <div><small>CURRENT DEVELOPMENT STATUS</small><h2>KNOWN <em>ISSUES.</em></h2></div>
-      </div>
+        <section class="hero-panel">
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                THE CLASSIC NEVER FADES
+            </div>
 
-      <div class="pn-warning-panel">
-        <div class="pn-warning-heading">
-          <span>!</span>
-          <div><h3>WORK IN PROGRESS</h3><p>Not everything is finished yet!</p></div>
+            <h1 class="titulo-eternal">ETERNAL<span class="title-dot">.</span></h1>
+            <p class="hero-kicker">FORTNITE OG EXPERIENCE</p>
+
+            <p class="texto-descricao">
+                Return to the classic Fortnite experience.
+                Relive the memories, explore familiar locations and
+                play with a community that keeps the old days alive.
+            </p>
+
+            <p class="estado-servidor">
+                <span class="status-indicator"></span>
+                <span class="servidor">SERVERS</span>
+                <span class="status-online">ONLINE</span>
+            </p>
+
+            <a href="https://download1338.mediafire.com/8ra57fy8c2mgE9dxU6EQMufnf2CIk2UpDAvrDmZnJxYiEedq3VBKAatPj5-NwRaSRW3OsbVqEjC1H3Qwev22PLmVFwPO318g5FbGgxpwWFqDiB5JKBxqla4u4HtWQnp8QWmOeqK4uOVFFGElmU8KtdhPgp2p20VfxuQyHqFJrwkREKQ/v6fowv2etz3jiaw/eternalteste.rar"
+               class="download-button" id="downloadButton" target="_self">
+                <span>INSTALL ETERNAL</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" width="35" height="35">
+                  <path fill="#FFFFFF" d="M0 12.402l35.687-4.86.016 34.423-35.67.203zm35.67 33.529l.028 34.453L.028 75.48.026 45.7zm4.326-39.025L87.314 0v41.527l-47.318.376zm47.329 39.349l-.011 41.34-47.318-6.678-.066-34.739z"/>
+                </svg>
+            </a>
+
+            <p class="download-caption">A NEW ERA BEGINS. JOIN THE COMMUNITY.</p>
+        </section>
+
+        <div class="hero-bottom">
+            <span>THE CLASSIC NEVER FADES</span>
+            <span class="hero-bottom-line"></span>
+            <span>PROJECT ETERNAL</span>
         </div>
-        <ul class="pn-issue-list">
-          <li>Some interface sections still display English text when Portuguese is selected.</li>
-          <li>Some screens still contain elements from the previous Syndicate design.</li>
-          <li>Interface modes need more substantial visual and functional differences.</li>
-          <li>Additional animations and transitions are planned.</li>
-          <li>The complete ETERNAL rebranding is still in progress.</li>
-          <li>Discord Developer Application migration is pending.</li>
-          <li>A final distribution ZIP package has not yet been generated.</li>
-          <li>Full game startup has not been validated.</li>
-        </ul>
-      </div>
-    </section>
+    </main>
 
-    <section class="pn-section pn-container" id="whats-next">
-      <div class="pn-section-heading">
-        <span class="pn-section-number">04</span>
-        <div><small>THE ROAD AHEAD</small><h2>WHAT'S <em>NEXT?</em></h2></div>
-      </div>
-      <p class="pn-section-lead">We're preparing a much bigger transformation.</p>
-
-      <div class="pn-roadmap">
-        <div class="pn-roadmap-intro">
-          <span>✦</span>
-          <h3>THE FUTURE OF ETERNAL.</h3>
-          <p>Our upcoming work focuses on:</p>
-        </div>
-        <ol>
-          <li><b>01</b><span>A complete redesign of every launcher page.</span><i>↗</i></li>
-          <li><b>02</b><span>A consistent ETERNAL visual identity.</span><i>↗</i></li>
-          <li><b>03</b><span>Fully functional interface modes.</span><i>↗</i></li>
-          <li><b>04</b><span>Complete Portuguese and English localization.</span><i>↗</i></li>
-          <li><b>05</b><span>Beautiful, smooth animations and transitions.</span><i>↗</i></li>
-          <li><b>06</b><span>Updated Discord Developer Application integration.</span><i>↗</i></li>
-          <li><b>07</b><span>Improved customization options.</span><i>↗</i></li>
-          <li><b>08</b><span>A clean, ready-to-distribute ZIP package.</span><i>↗</i></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="pn-ending">
-      <div class="pn-ending-glow"></div>
-      <div class="pn-ending-content">
-        <small>END OF UPDATE 1.0.0</small>
-        <h2>SEE YOU IN<br><span>ETERNAL.</span></h2>
-        <p class="pn-ending-tagline">THIS IS ONLY THE BEGINNING.</p>
-        <div class="pn-ending-line"></div>
-        <p>Thank you to everyone following the project and supporting its development.</p>
-        <strong>ETERNAL — Relive the experience.</strong>
-      </div>
-    </section>
-  </main>
-
-  <footer class="pn-footer">
-    <p>© 2026 PROJECT ETERNAL. ALL RIGHTS RESERVED.</p>
-    <span>THE CLASSIC NEVER FADES.</span>
-  </footer>
-
+    <footer class="site-footer">
+        <span>© 2026 PROJECT ETERNAL</span>
+        <span>NOT AFFILIATED WITH EPIC GAMES OR FORTNITE.</span>
+    </footer>
 </body>
 </html>
